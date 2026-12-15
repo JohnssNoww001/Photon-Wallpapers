@@ -12,11 +12,11 @@ Browse thousands of pictures and live wallpapers, set them in one click, and let
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free-22c55e?style=flat-square)
 
-[**Download**](https://github.com/JohnssNoww001/Photon-Wallpapers/releases/latest) · [Features](#features) · [Install](#install) · [Roadmap](#roadmap) · [Feedback](https://github.com/JohnssNoww001/Photon-Wallpapers/issues)
+[**Download**](https://github.com/JohnssNoww001/Photon-Wallpapers/releases/latest) · [Screenshots](#screenshots) · [Features](#features) · [Install](#install) · [Roadmap](#roadmap) · [Feedback](https://github.com/JohnssNoww001/Photon-Wallpapers/issues)
 
 <br>
 
-<img src="assets/screenshot-main.png" alt="Photon Wallpapers main window" width="880">
+<img src="assets/screenshot-browse.png" alt="Photon Wallpapers browse page" width="880">
 
 </div>
 
@@ -70,13 +70,17 @@ Browse thousands of pictures and live wallpapers, set them in one click, and let
 
 <div align="center">
 
-| Browse | Live wallpapers | Favorites |
-| :---: | :---: | :---: |
-| <img src="assets/screenshot-browse.png" width="270"> | <img src="assets/screenshot-live.png" width="270"> | <img src="assets/screenshot-favorites.png" width="270"> |
+| Live wallpapers | Favorites |
+| :---: | :---: |
+| <img src="assets/screenshot-live.png" width="420"> | <img src="assets/screenshot-favorites.png" width="420"> |
 
-| Featured | Settings | Lock screen |
-| :---: | :---: | :---: |
-| <img src="assets/screenshot-featured.png" width="270"> | <img src="assets/screenshot-settings.png" width="270"> | <img src="assets/screenshot-lockscreen.png" width="270"> |
+| Featured | Settings |
+| :---: | :---: |
+| <img src="assets/screenshot-featured.png" width="420"> | <img src="assets/screenshot-settings.png" width="420"> |
+
+| Lock screen |
+| :---: |
+| <img src="assets/screenshot-lockscreen.png" width="420"> |
 
 </div>
 
